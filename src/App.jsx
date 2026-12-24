@@ -57,7 +57,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang
-    document.title = lang === 'fr' ? 'Portfolio Almia Nour' : 'Almia Nour, portfolio'
+    document.title = 'Portfolio Almia Nour'
     try { localStorage.setItem('lang', lang) } catch { /* storage blocked */ }
   }, [lang])
 
