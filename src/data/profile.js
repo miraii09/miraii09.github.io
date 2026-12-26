@@ -21,12 +21,12 @@ export const profile = {
   },
   summary: {
     fr: "Étudiante en 3e année de Licence Nationale en Business Computing, parcours Business Information Systems, à l’ISG Tunis, classée 7ᵉ de la promotion à l’issue de la 2ᵉ année. Profil polyvalent en systèmes d’information, avec des compétences en développement logiciel et web, bases de données, sécurité informatique et gestion de projets. Rigoureuse, adaptable, autonome et dotée d’un bon esprit d’équipe, avec une première expérience en environnement industriel.",
-    en: 'Third-year student in the National Bachelor in Business Computing, Business Information Systems track, at ISG Tunis, ranked 7th in my class at the end of the second year. A versatile information systems profile, with skills in software and web development, databases, IT security and project management. Rigorous, adaptable, autonomous and a good team player, with first experience in an industrial environment.',
+    en: 'Third-year student in the National Bachelor in Business Computing, Business Information Systems track, at ISG Tunis, 7th among my university cohort at the end of the second year. A versatile information systems profile, with skills in software and web development, databases, IT security and project management. Rigorous, adaptable, autonomous and a good team player, with first experience in an industrial environment.',
   },
   facts: [
     { k: { fr: 'Université', en: 'Uni' }, v: { fr: 'ISG Tunis, Université de Tunis', en: 'ISG Tunis, University of Tunis' } },
     { k: { fr: 'Parcours', en: 'Track' }, v: { fr: 'Business Information Systems, 3e année', en: 'Business Information Systems, 3rd year' } },
-    { k: { fr: 'Classement', en: 'Ranking' }, v: { fr: '7ᵉ de la promotion en 2ᵉ année', en: '7th in my class in 2nd year' } },
+    { k: { fr: 'Classement', en: 'Ranking' }, v: { fr: '7ᵉ de la promotion en 2ᵉ année', en: 'Placed among the Top 10 students in my cohort in 2nd year' } },
     { k: { fr: 'Ville', en: 'City' }, v: { fr: 'Bizerte, Tunisie', en: 'Bizerte, Tunisia' } },
   ],
 }
